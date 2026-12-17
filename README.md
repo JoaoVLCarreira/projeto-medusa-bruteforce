@@ -8,7 +8,7 @@ Aprendizado de bruteforce usando Kali Linux e Metasploitable 2 no Proxmox
   Hypervisior: Proxmox VE
   Kali Linux
   
-  - VMBR0: Rede de gerência/internet
+  - VMBR0: Rede de gerência/internet para atualizações de pacotes
     
   - VMBR1: Rede interna isolada, compartilhada com o metasploitable 2
     
